@@ -1,0 +1,76 @@
+.case1 {
+  display: flex;
+}
+.case-pararaph{
+font-family: open sans,sans-serif;
+}
+
+.case-pararaph,
+.case-image{
+  flex: 1;
+}
+
+.case-pararaph{
+  text-align: center;
+}
+
+.p1-case{
+  margin-top: 55px;
+  
+  font-weight: 550;
+}
+
+.p2-case{
+  color: rgb(17, 17, 17);
+  font-size: 40px;
+  font-weight: 300;
+}
+.p3-case{
+  color: rgb(49, 49, 49);
+  font-size: 16px;
+}
+
+.cases-image{
+  box-sizing: border-box;
+  display: flex;
+}
+
+.case-image-row1,
+.case-image-row2{
+  margin-left: 10px;
+  margin-right: 10px;
+  flex-direction: row;
+}
+.case-image1,
+.case-image2,
+.case-image3,
+.case-image4,
+.case-image5,
+.case-image6,
+.case-image7,
+.case-image8 {
+  margin-left: 10px;
+  margin-right: 10px;
+  flex: 1;
+  height: 215px;
+  width: 24.3%;
+}
+
+.case-image-row1 input[type="checkbox"],
+.case-image-row2 input[type="checkbox"] {
+  display: none;
+}
+
+.case-image-row1 img,
+.case-image-row2 img {
+  margin: 1px;
+  transition: transform 0.25s ease;
+  cursor: pointer;
+}
+
+.case-image-row1 input[type="checkbox"]:checked ~ img,
+.case-image-row1 input[type="checkbox"]:checked ~ img {
+  margin-left: 30%;
+  transform: scale(2);
+  cursor: pointer;
+}

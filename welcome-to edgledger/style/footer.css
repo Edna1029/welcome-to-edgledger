@@ -1,0 +1,35 @@
+.footer{
+  font-family: open sans,sans-serif;
+  height: 190px;
+  width: 100%;
+  background-color: rgb(51, 51, 51);
+  color: white;
+  text-align: center;
+  display: flex;
+}
+
+
+.social-media-icon,
+.footer p{
+  flex: 1;
+}
+
+.footer-img1{
+  margin-top: 50px;
+
+}
+
+.footer-img1,
+.footer-img2,
+.footer-img3,
+.footer-img4 {
+  margin-left: 18px;
+  margin-right: 8px;
+}
+
+.footer-img1:hover,
+.footer-img2:hover,
+.footer-img3:hover,
+.footer-img4:hover {
+  background-color: green;
+}

@@ -1,0 +1,55 @@
+.home1{
+  font-family: open sans,sans-serif;
+  border: 1px;
+  border-color: black;
+  position: relative;
+}
+
+.home-center-par{
+  color: white;
+  position: absolute;
+  top: 25%;
+  left: 33%;
+  right: 30%;
+  display: block;
+}
+
+.home-text1{
+  font-size: 55px;
+  display: block;
+  font-weight: 300;
+  margin-bottom: 0;
+
+}
+
+.home-text2{
+    font-size: 23px;
+    margin-bottom: 0;
+  
+  
+}
+
+.button-RM-home{
+  font-size: 18px;
+  
+  height: 48px;
+  width: 150px;
+  margin-top: 25px;
+  margin-left: 35%;
+  border-radius: 4px;
+  color: white;
+  background-color: rgb(34, 165, 64);
+  text-align: center;
+  scroll-behavior: smooth;
+}
+
+.joe{
+  display: block;
+  height: 650px;
+  width: 100%;
+  margin-top: -10px;
+  margin-left: -10px;
+  margin-right: 0px;
+  flex: 1;
+
+ }

@@ -1,0 +1,75 @@
+.header{
+ background-color:  rgb(51, 51, 51, 0.7);
+  font-family: open sans,sans-serif;
+  
+  height: 70px;
+  font-size: 16px;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  z-index: 100;
+  
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.left-header{
+  font-size: 32px;
+  padding-left: 30px;
+  padding-top: 10px;
+  flex: 1.75;
+  
+  display: flex;
+  flex-direction: row;
+}
+
+.edge1{
+  font-size: 40px;
+  color: green;
+}
+
+.edge{
+  color: green;
+}
+
+.right-header{
+  padding-right: 22px;
+  padding-top: 20px;
+  font-size: 18px;
+
+  flex: 1;
+  border-width: 1px;
+  display: flex;
+  flex-direction: row;
+
+}
+
+.home{
+  display:inline-block;
+}
+
+.home,
+.about,
+.cases,
+.blog,
+.contact {
+  text-align: center;
+  cursor: pointer;
+  flex: 1;
+  scroll-behavior: smooth;
+  color: white;
+}
+
+.home:hover,
+.about:hover,
+.cases:hover,
+.blog:hover,
+.contact:hover {
+  border-bottom: solid;
+  border-width: 4px;
+  padding-bottom: 0;
+  border-color: green;
+}
